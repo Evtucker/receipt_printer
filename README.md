@@ -1,1 +1,1 @@
-# receipt_printer
+Evtucker's Receipt Printer
